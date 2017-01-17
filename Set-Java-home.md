@@ -1,5 +1,5 @@
 
-# Temporary setting Up Java compiler path
+### Temporary setting Up Java compiler path
 
 Check java version in cmd
 
