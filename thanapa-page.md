@@ -1,3 +1,5 @@
-# Welcome to the soa_group1 wiki!
+# the soa_group1
 
 ### by Thanapa
+
+--!! [Click me](Home) !!--
