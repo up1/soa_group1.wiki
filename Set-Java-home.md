@@ -13,11 +13,11 @@ If the system not recognize javac,
 
 you have to set jdk path by using these command below
 
-1. Set java home path (without space)
+1.Set java home path (without space)
 
 `set JAVA_HOME=*your jdk path* `
 
-2. Put this path into system
+2.Put this path into system
 
 `set PATH=.;%JAVA_HOME%\bin'%PATH%`
 
