@@ -4,3 +4,4 @@ Welcome to the soa_group1 wiki!
 * [JesseGade](JesseGade)
 * [Thanapa](thanapa page)
 * [Thara](Thara)
+* [Traisak](Traisak) 
