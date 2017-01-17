@@ -5,3 +5,9 @@ Welcome to the soa_group1 wiki!
 * [Thanapa](thanapa page)
 * [Thara](Thara)
 * [Traisak](Traisak) 
+
+------------
+
+## Assignment
+
+1. [set  java home](https://github.com/up1/soa_group1/wiki/Set-Java-home)
