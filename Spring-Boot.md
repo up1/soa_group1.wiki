@@ -9,3 +9,29 @@
 3.พิมพ์ mvn clean package (folder ที่จะรัน maven ได้ต้องมีไฟล์ pom.xml ซึ่งเป็นตัวconfiguration ของ maven)
 เมื่อทำการ build เรียบร้อยแล้ว จะมีโฟลเดอร์ target อยู่ภายใน โฟลเดอร์ user-service ซึ่งเป็นสิ่งที่maven ทำการ compile และสร้างให้อัตโนมัติ 
 ถ้าใช้คำสั่ง mvn clean โฟลเดอร์ target จะหายไป เป็นการเคลียร์สิ่งที่ maven ทำอยู่ก่อนหน้าทั้งหมด พอใช้คำสั่ง mvn clean package แล้ว folder target จะกลับมา และในนั้นจะมี ไฟล์ user-service.jar อยู่
+
+4.เมื่อได้ user-service.jar จะสามารถ run และ start service ที่เราทำไว้ได้ โดยเราสั่ง run ด้วยคำสั่งนี้
+
+``````````java -jar target/user-service.jar``````````
+
+เมื่อใช้คำสั่งนี้ spring boot จะถูก start ขึ้นมา 
+
+5.เมื่อ spring boot start ขึ้นมาแล้ว ก็จะสามารถต่อเข้า service ตาม port และ url ที่เราเขียนไว้ใน code ได้
+เช่น ใน user service ใช้ port 9001 และ /user เพื่อเรียก service ของ user
+พิมพ์ url นี้ใน web browser
+
+http://localhost:9001/user
+
+โดยจะแสดงข้อมูล user ขึ้นมาดังภาพ แสดงว่าเราเรียกใช้ service นั้นสำเร็จและมีการส่งข้อมูลของ user คนนั้นกลับมา
+
+[ภาพ]
+
+
+จะสังเกตได้ว่า ใน folder user-service จะมีไฟล์ pom.xml อยู่ ไฟล์ pom.xml เป็นทุกสิ่งทุกอย่างของmaven project ไม่ว่าจะเป็น configuration ,ชื่อไฟล์, version 
+โฟลเดอร์ src เป็นที่เก็บsource code ที่จะถูก compile และdeploy ขึ้น production
+
+ถ้าต้องการเปลี่ยน port ให้ เข้าไปแก้ไขportได้ในไฟล์ application.properties ในโฟลเดอร์ resource
+
+
+
+
