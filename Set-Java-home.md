@@ -1,17 +1,17 @@
 
 ### Temporary setting Up Java compiler path
 
-Check java version in cmd
+ตรวจสอบเวอร์ชันของ java ด้วย cmd
 
 `java -version`
 
-Check javac (Java compiler) by this command
+ตรวจสอบ javac (Java compiler) ด้วยคำสั่ง
 
 `javac -version`
 
-If the system not recognize javac, 
+ถ้าระบบไม่สามารถเรียกใช้ javac ได้, 
 
-you have to set jdk path by using these command below
+คุณจำเป็นต้องระบุที่อยู่ sdk ด้วยคำสั่งด้านล่าง
 
 1.Set java home path (without space)
 
