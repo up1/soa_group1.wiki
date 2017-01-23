@@ -1,3 +1,4 @@
+## การBuild Project
 1. ดาวน์โหลด หรือ clone demo service จาก [`https://github.com/up1/demo-service.git`](https://github.com/up1/demo-service.git)
 
 1. change drive ใน command line ไปที่โฟลเดอร์ demo service และเข้าไปที่ user-service
@@ -39,15 +40,28 @@
     โดยจะแสดงข้อมูล user ขึ้นมาดังภาพ แสดงว่าเราเรียกใช้ service นั้นสำเร็จและมีการส่งข้อมูลของ user คนนั้นกลับมา  
     ![Imgur](http://i.imgur.com/u8ZCskr.png)
 
-    จะสังเกตได้ว่า ใน folder user-service จะมีไฟล์ pom.xml อยู่ ไฟล์ pom.xml เป็นทุกสิ่งทุกอย่างของ  
-    maven project ไม่ว่าจะเป็น configuration ,ชื่อไฟล์, version โฟลเดอร์ src เป็นที่เก็บsource code  
-    ที่จะถูก compile และdeploy ขึ้น production
-
-    ![Imgur](http://i.imgur.com/sFgEFOM.png)
-
     ถ้าต้องการเปลี่ยน port ให้ เข้าไปแก้ไขportได้ในไฟล์ application.properties ในโฟลเดอร์ resource
 
     ![Imgur](http://i.imgur.com/xfsRYjF.png)
+___
+## โครงสร้างของ Maven
+
+    ![Imgur](http://i.imgur.com/sFgEFOM.png)
+    จะสังเกตได้ว่า ใน folder user-service จะมีไฟล์ `pom.xml` อยู่ ไฟล์ pom.xml เป็นทุกสิ่งทุกอย่างของ  
+    maven project ไม่ว่าจะเป็น configuration ,ชื่อไฟล์, version 
+
+    ![pic](https://s24.postimg.org/hdqqbi2l1/image.jpg)  
+    `โฟลเดอร์ src` เป็นที่เก็บsource codeที่จะถูก compile และ deploy ขึ้น production  
+    `src/main/java` จะเก็บ java file  
+    `src/main/java/demo` เป็น package ที่ชื่อว่า demo  
+    `src/main/java/demo/UserServiceApplication.java` ไฟล์หลักของSpring Boot ถ้าไม่มีไฟล์นี้จะรันไม่ขึ้น  
+    `src/main/java/resource` เก็บทรัพยากร    
+    `src/main/java/resource/application.properties` เป็นไฟล์สำหรับเปลี่ยน port
+    
+    
+
+    
+
 
 
 
