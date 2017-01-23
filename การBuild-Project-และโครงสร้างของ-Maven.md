@@ -2,7 +2,7 @@
 1. ดาวน์โหลด หรือ clone demo service จาก [`https://github.com/up1/demo-service.git`](https://github.com/up1/demo-service.git)
 
 1. change drive ใน command line ไปที่โฟลเดอร์ demo service และเข้าไปที่ user-service
-    ```
+    ```winbatch
     cd demo-service-master
     cd user-service
     ```
