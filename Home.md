@@ -11,3 +11,4 @@ Welcome to the soa_group1 wiki!
 ## Assignment
 
 1. [set  java home](https://github.com/up1/soa_group1/wiki/Set-Java-home)
+2. [Spring Boot](Spring Boot)
