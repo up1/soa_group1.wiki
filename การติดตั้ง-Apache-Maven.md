@@ -1,9 +1,9 @@
 1. เข้าไปที่ https://maven.apache.org/download.cgi แล้วโหลด [apache-maven-3.3.9-bin.zip](http://www-us.apache.org/dist/maven/maven-3/3.3.9/binaries/apache-maven-3.3.9-bin.zip
-1. ทำการแตกไฟล์ folder
+1. ทำการแตกไฟล์
 
    ![img](https://s30.postimg.org/wsei7tpbl/image.jpg)
 
-   ที่แตกไฟล์นี้เรียกว่า maven home
+   folder ที่แตกไฟล์นี้เรียกว่า maven home
 1. เปิด cmd
 1. พิมพ์ `set MAVEN_HOME=(pathของโฟลเดอร์maven ที่แตกไฟล์ไว้)` แล้วกด Enter
 1. พิมพ์ `set PATH=.;%MAVEN_HOME%\bin;%PATH%` แล้วกด Enter
