@@ -20,7 +20,7 @@
 เช่น ใน user service ใช้ port 9001 และ /user เพื่อเรียก service ของ user
 พิมพ์ url นี้ใน web browser
 
-http://localhost:9001/user
+[http://localhost:9001/user](http://localhost:9001/user)
 
 โดยจะแสดงข้อมูล user ขึ้นมาดังภาพ แสดงว่าเราเรียกใช้ service นั้นสำเร็จและมีการส่งข้อมูลของ user คนนั้นกลับมา
 
