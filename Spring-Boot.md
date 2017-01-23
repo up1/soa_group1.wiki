@@ -14,7 +14,9 @@
 
 ``````````java -jar target/user-service.jar``````````
 
-เมื่อใช้คำสั่งนี้ spring boot จะถูก start ขึ้นมา 
+เมื่อใช้คำสั่งนี้ spring boot จะถูก start ขึ้นมา
+ 
+![Imgur](http://i.imgur.com/u46M23g.png)
 
 5.เมื่อ spring boot start ขึ้นมาแล้ว ก็จะสามารถต่อเข้า service ตาม port และ url ที่เราเขียนไว้ใน code ได้
 เช่น ใน user service ใช้ port 9001 และ /user เพื่อเรียก service ของ user
@@ -24,14 +26,15 @@
 
 โดยจะแสดงข้อมูล user ขึ้นมาดังภาพ แสดงว่าเราเรียกใช้ service นั้นสำเร็จและมีการส่งข้อมูลของ user คนนั้นกลับมา
 
-[ภาพ]
+![Imgur](http://i.imgur.com/u8ZCskr.png)
 
+จะสังเกตได้ว่า ใน folder user-service จะมีไฟล์ pom.xml อยู่ ไฟล์ pom.xml เป็นทุกสิ่งทุกอย่างของmaven project ไม่ว่าจะเป็น configuration ,ชื่อไฟล์, version โฟลเดอร์ src เป็นที่เก็บsource code ที่จะถูก compile และdeploy ขึ้น production
 
-จะสังเกตได้ว่า ใน folder user-service จะมีไฟล์ pom.xml อยู่ ไฟล์ pom.xml เป็นทุกสิ่งทุกอย่างของmaven project ไม่ว่าจะเป็น configuration ,ชื่อไฟล์, version 
-โฟลเดอร์ src เป็นที่เก็บsource code ที่จะถูก compile และdeploy ขึ้น production
+![Imgur](http://i.imgur.com/sFgEFOM.png)
 
 ถ้าต้องการเปลี่ยน port ให้ เข้าไปแก้ไขportได้ในไฟล์ application.properties ในโฟลเดอร์ resource
 
+![Imgur](http://i.imgur.com/xfsRYjF.png)
 
 
 
