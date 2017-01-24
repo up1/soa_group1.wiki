@@ -1,6 +1,7 @@
 # ระบบขายสินค้าออนไลน์
 
 ### Feature
+* register
 * login
 * search
 * filter
