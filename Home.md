@@ -8,7 +8,7 @@ Welcome to the soa_group1 wiki!
 
 ------------
 
-## Assignment
+## Assignment1 17/01/2017
 
 1. [set java home](set java home)
 2. [การติดตั้ง Apache maven](การติดตั้ง Apache maven)
@@ -17,3 +17,7 @@ Welcome to the soa_group1 wiki!
 ## Project
 
 * [Overview](https://github.com/up1/soa_group1/wiki/Project)
+
+## Assignment2 24/01/2017
+
+* [การRun User-service](การRun User-service)
