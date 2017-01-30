@@ -25,7 +25,7 @@
 1. เปิดไฟล์ application.properties ด้วย IDE หรือ text editor
 ![img7](https://s27.postimg.org/fj9dr5s2r/image.jpg)
 
-   เพื่อทำการแก้ไข ในส่วนของ datasource.url เลข 3306 คือเลข port ของ MySQL ถ้าเครื่องนั้นไม่ได้ใช้port3306 ให้เปลี่ยนเลข port ตามที่ใช้   
+   เพื่อทำการแก้ไข ในส่วนของ datasource.url เลข 3306 คือเลข port ของ MySQL ถ้าเครื่องนั้นไม่ได้ใช้ port 3306 ให้เปลี่ยนเลข port ตามที่ใช้
 ส่วนด้านหลัง / คือชื่อ database ที่ทำการสร้างไว้ datasource.username ให้ใส่ username datasource.password ให้ใส่ password ของเครื่องนั้นๆ เหมือนกันกับที่ใส่ตอนเข้า mysql
 
 1. เปิด cmd
