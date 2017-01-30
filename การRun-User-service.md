@@ -15,3 +15,34 @@
 
 
 #### ขั้นตอนการ Run User service
+1. Clone user-service ที่นี่
+![img5](https://s27.postimg.org/44cwmjfqb/image.png)
+
+1. แตกไฟล์
+
+   ![img6](https://s27.postimg.org/xxjwv54df/image.png)
+
+1. เปิดไฟล์ application.properties ด้วย IDE หรือ text editor
+![img7](https://s27.postimg.org/fj9dr5s2r/image.jpg)
+
+   เพื่อทำการแก้ไข ในส่วนของ datasource.url เลข 3306 คือเลข port ของ MySQL ถ้าเครื่องนั้นไม่ได้ใช้port3306 ให้เปลี่ยนเลข port ตามที่ใช้   
+ส่วนด้านหลัง / คือชื่อ database ที่ทำการสร้างไว้ datasource.username ให้ใส่ username datasource.password ให้ใส่ password ของเครื่องนั้นๆ เหมือนกันกับที่ใส่ตอนเข้า mysql
+
+1. เปิด cmd
+
+1. เปลี่ยน directory ไปที่ folder user-service
+
+   ![img8](https://s27.postimg.org/xncebspr7/image.png)
+
+1. พิมพ์ mvn clean package เพื่อทำการ build (build ครั้งแรกใช้เวลาสักครู่)
+![img9](https://s27.postimg.org/p6hhemag3/image.png)
+
+1. พิมพ์ `java -jar ./target/user-service.jar`
+
+1. เปิด web browser พิมพ์ `localhost:9001/users?page=1&item_per_page=5`   
+page=<หน้าที่จะให้แสดง> และ item_per_page=<จำนวนรายชื่อที่จะให้แสดงในหน้านั้นๆ>
+
+   ![img10](https://s27.postimg.org/7uh4t6gyr/image.png)
+
+   โดยข้อมูลทีเรียกขึ้นมาแสดง จะอยู่ในไฟล์ schema.sql
+![img11](https://s27.postimg.org/v9z1yj0pv/image.png)
