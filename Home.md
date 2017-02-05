@@ -21,3 +21,6 @@ Welcome to the soa_group1 wiki!
 ## Assignment2 24/01/2017
 
 * [การRun User-service](การRun User-service)
+
+## Assignment3 31/01/2017  
+ * [การติดตั้งและใช้งาน Go](การติดตั้งและใช้งาน Go)
