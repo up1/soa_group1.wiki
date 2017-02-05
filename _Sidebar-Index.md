@@ -1,13 +1,10 @@
 ### Index
-* Assignment1 17/01/2017
-  * [set java home](set java home)  
-  * [การติดตั้ง Apache maven](การติดตั้ง Apache maven)  
-  * [การBuild Project และโครงสร้างของ Maven](การBuild Project และโครงสร้างของ Maven) 
-
+* Assignment1 17/01/2017  
+ * [set java home](set java home)
+ * [การติดตั้ง Apache maven](การติดตั้ง Apache maven)
+ * [การBuild Project และโครงสร้างของ Maven](การBuild Project และโครงสร้างของ Maven)
 * [Project](Project)
-
-* Assignment2 24/01/2017
+* Assignment2 24/01/2017  
  * [การRun User-service](การRun User-service)
-
 * Assignment3 31/01/2017  
  * [การติดตั้งและใช้งาน Go](การติดตั้งและใช้งาน Go)
