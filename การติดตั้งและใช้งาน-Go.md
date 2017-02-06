@@ -5,7 +5,7 @@
     ![Imgur](http://i.imgur.com/YLttynl.png)
   
 1. change drive ไปที่ path ที่จะทำงานนั้น
-1. ใช้คำสั่ง set gopath เพื่อ set path ที่เราต้องการจะทำงาน `set gopath=D:\soa\day04`
+1. ใช้คำสั่ง set gopath เพื่อ set path ที่เราต้องการจะทำงาน `set gopath=C:\soa\user-service\src\test`
   
     ![Imgur](http://i.imgur.com/z5EVfmq.png)
   
