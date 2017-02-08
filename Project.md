@@ -8,7 +8,6 @@
 * wishlist
 * cart
 * ดูรายละเอียดสินค้า
-* order tracking
 * จัดหมวดหมู่สินค้า
 
 ### Service
@@ -17,7 +16,6 @@
 * order
 * wishlist
 * cart
-* order tracking
 * billing
 
 ### Service Diagram
