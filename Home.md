@@ -26,3 +26,4 @@ Welcome to the soa_group1 wiki!
  * [การติดตั้งและใช้งาน Go](การติดตั้งและใช้งาน Go)
 
 ## Assignment3 7/02/2017  
+* [REST Design](https://github.com/up1/soa_group1/blob/master/presentation/SOAgroup1_design.pdf)
