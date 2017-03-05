@@ -18,5 +18,7 @@
 1. เข้าไปที่ `localhost:9000`
 ![img5](http://i.imgur.com/ioRe5Tp.png)
 
+1. ลองเปลี่ยนเป็น `@CrossOrigin(origins = "http://localhost:9000/")`
+
 
 
