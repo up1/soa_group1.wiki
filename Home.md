@@ -25,8 +25,9 @@ Welcome to the soa_group1 wiki!
 ## Assignment3 31/01/2017  
  * [การติดตั้งและใช้งาน Go](การติดตั้งและใช้งาน Go)
 
-## Assignment4 7/02/2017  
+## Assignment4 07/02/2017  
 * [REST Design](https://github.com/up1/soa_group1/blob/master/presentation/SOAgroup1.pdf)
 
 ## Assignment5 21/02/2017
 * [การ Start web application](การ Start web application)
+* [อธิบายCORS](อธิบายCORS)
