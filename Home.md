@@ -26,7 +26,7 @@ Welcome to the soa_group1 wiki!
  * [การติดตั้งและใช้งาน Go](การติดตั้งและใช้งาน Go)
 
 ## Assignment4 07/02/2017  
-* [REST Design](https://github.com/up1/soa_group1/blob/master/presentation/SOAgroup1.pdf)
+* [REST Design](https://github.com/up1/soa_group1/blob/master/presentation/REST_design.pdf)
 
 ## Assignment5 21/02/2017
 * [การ Start web application](การ Start web application)
