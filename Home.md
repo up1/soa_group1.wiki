@@ -31,3 +31,6 @@ Welcome to the soa_group1 wiki!
 ## Assignment5 21/02/2017
 * [การ Start web application](การ Start web application)
 * [อธิบายCORS](อธิบายCORS)
+
+## Assignment6 07/03/2017
+* [Work flow diagram](https://github.com/up1/soa_group1/wiki/Work-flow-diagram)
