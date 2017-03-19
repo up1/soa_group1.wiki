@@ -34,3 +34,4 @@ Welcome to the soa_group1 wiki!
 
 ## Assignment6 07/03/2017
 * [Work flow diagram](https://github.com/up1/soa_group1/wiki/Work-flow-diagram)
+* [Database Schema](https://github.com/up1/soa_group1/wiki/Database)
