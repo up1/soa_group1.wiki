@@ -1,0 +1,5 @@
+![user](https://github.com/up1/soa_group1/blob/master/presentation/database/db_user.png?raw=true)
+![product](https://github.com/up1/soa_group1/blob/master/presentation/database/db_product.png?raw=true)
+![cart](https://github.com/up1/soa_group1/blob/master/presentation/database/db_cart.png?raw=true)
+![wishlist](https://github.com/up1/soa_group1/blob/master/presentation/database/db_wishlist.png?raw=true)
+![billing](https://github.com/up1/soa_group1/blob/master/presentation/database/db_billing.png?raw=true)
