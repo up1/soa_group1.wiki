@@ -20,7 +20,7 @@
 1. เปิด cmd แล้ว cd เข้าไปที่โปรเจค สั่ง `mvn package`
 2. หาไฟล์ .jar ในโฟลเดอร์ target 
 3. พิมพ์ใน cmd `java -jar target/ชื่อไฟล์.jar` 
-4. ลองเข้า  localhost:8080 เพื่อเปิดเซอร์วิสของเรา
+4. ลองเข้า  localhost:8080 เพื่อเปิดเซอร์วิสของเรา![](https://scontent.fbkk2-3.fna.fbcdn.net/v/t35.0-12/17693102_10207412241698429_1510820183_o.png?oh=1f2242d01acf61a09cf6d157462675fb&oe=58E067A4)
 5. เปิดโฟลเดอร์ `src/main` แล้วสร้างโฟลเดอร์ชื่อ docker
 6. ในโฟลเดอร์ `src/main/docker` สร้างไฟล์ชื่อ `Dockerfile` เป็นไฟล์ไม่มีนามสกุล
 7. พิมพ์ตามนี้ลงใน Dockerfile _//อย่าลืมแก้ชื่อไฟล์.jar ด้วยนะ_
@@ -59,15 +59,25 @@ ENTRYPOINT [ "sh", "-c", "java $JAVA_OPTS -Djava.security.egd=file:/dev/./urando
 </build>
 ```
 
-แก้ ` <docker.image.prefix>springio</docker.image.prefix>` จาก `springio` เป็นชื่อ account เราใน docker hub _// ต้องสร้าง repo ชื่อเดียวกับเซอร์วิสเราใน docker hub ก่อนนะ_
+แก้ ` <docker.image.prefix>springio</docker.image.prefix>` จาก `mimiiiz` เป็นชื่อ account เราใน docker hub _// ต้องสร้าง repo ชื่อเดียวกับเซอร์วิสเราใน docker hub ก่อนนะ_
 
 ![](https://scontent.fbkk2-3.fna.fbcdn.net/v/t35.0-12/17692570_10207412039933385_465477278_o.png?oh=a0e00d087b66738756a4750b42d55d51&oe=58E05173)
 
 9. กด `alt + Enter` ตรง docker-maven-plugin เพื่อ import แล้ว sync 
-
-**ต่อไปจะเป็นการ build โปรเจคผ่าน docker ด้วยคำสั่ง ซึ่งจะเป็นการโยน Images ขึ้นใน Docker hub ด้วย**
 10. ปิดที่รันเซิร์ฟทิ้งไว้ทิ้งไปก่อน
-11. 
+11. ทำการ build โปรเจคผ่าน docker 
+
 ``` 
-mvn package docker:build -DpushImage ```
-11. 
+docker login
+mvn package docker:build
+```
+
+12. Push โปรเจคขึ้น Docker Hub ทำตามใน  [Doc](https://docs.docker.com/engine/getstarted/step_six/#step-1-tag-and-push-the-image) ของ Docker ที่เคยให้อ่าน
+
+13. ลองเช็คในเว็บ Docker Hub ดู มันจะเห็นสิ่งที่เราอัพขึ้นมา
+![](https://scontent.fbkk2-3.fna.fbcdn.net/v/t35.0-12/17693102_10207412241698429_1510820183_o.png?oh=1f2242d01acf61a09cf6d157462675fb&oe=58E067A4)
+
+14. สุดท้ายก็ลองรันผ่าน Docker จย้าาาาาา
+``` docker run -p 8080:9002 -t mimiiiz/authentication-service ```
+- 8080 คือ port ที่จะให้ข้างนอกเรียก
+- 9002 คือ port ภายในของเซอร์วิสเรา
