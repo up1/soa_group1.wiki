@@ -1,4 +1,4 @@
-# Install Docker
+## Install Docker
 1. Load and Install [Docker for window 10](https://docs.docker.com/docker-for-windows/install/#download-docker-for-windows)
 2. เข้า Control Panel > Programs and Features > Turn Windows features on or off
 3. ติ๊กถูกที่ Hyper-V 
@@ -9,17 +9,21 @@
 5. หลังจาก Restart แล้ว ดูที่มุมล่างขวาของ Window จะมีรูปปลาวาฬอยู่ รอสถานะจาก Starting เป็น Running 
 6. ตอนนี้ Docker พร้อมใช้งานแล้วจ้า ลองเปิด cmd แล้วพิมพ์ docker -v เพื่อเช็คดู ถ้าขึ้น version ก็เป็นเสร็จ
 
-# ทดลอง Push-Pull Image ขึ้น Dockerhub
+## ทดลอง Push-Pull Image ขึ้น Dockerhub
 ทำตาม [Doc](https://docs.docker.com/engine/getstarted/) ของ Docker โลด
+**สิ่งที่ต้องทำได้จากขั้นตอนนี้คือ**
+1. มี account Docker hub
+2. Create Repo 
+3. Push-Pull images
 
-# Spring Boot with Docker - Containerize
+## Spring Boot with Docker - Containerize
 1. เปิด cmd แล้ว cd เข้าไปที่โปรเจค สั่ง `mvn package`
 2. หาไฟล์ .jar ในโฟลเดอร์ target 
 3. พิมพ์ใน cmd `java -jar target/ชื่อไฟล์.jar` 
 4. ลองเข้า  localhost:8080 เพื่อเปิดเซอร์วิสของเรา
 5. เปิดโฟลเดอร์ `src/main` แล้วสร้างโฟลเดอร์ชื่อ docker
 6. ในโฟลเดอร์ `src/main/docker` สร้างไฟล์ชื่อ `Dockerfile` เป็นไฟล์ไม่มีนามสกุล
-7. พิมพ์ตามนี้ลงใน Dockerfile //อย่าลืมแก้ชื่อไฟล์.jar ด้วยนะ
+7. พิมพ์ตามนี้ลงใน Dockerfile _//อย่าลืมแก้ชื่อไฟล์.jar ด้วยนะ_
 
 ``` FROM frolvlad/alpine-oraclejdk8:slim
 VOLUME /tmp
@@ -31,7 +35,7 @@ ENTRYPOINT [ "sh", "-c", "java $JAVA_OPTS -Djava.security.egd=file:/dev/./urando
 8. ไปที่ไฟล์ `pom.xml` แล้วนำเหล่านี้ไปแปะ
 
 ``` <properties>
-   <docker.image.prefix>springio</docker.image.prefix>
+   <docker.image.prefix>**mimiiiz**</docker.image.prefix>
 </properties>
 <build>
     <plugins>
@@ -55,5 +59,15 @@ ENTRYPOINT [ "sh", "-c", "java $JAVA_OPTS -Djava.security.egd=file:/dev/./urando
 </build>
 ```
 
-9. กด `alt + Enter` ตรง docker-maven-plugin เพื่อ import แล้ว sync gradle
-10. 
+แก้ ` <docker.image.prefix>springio</docker.image.prefix>` จาก `springio` เป็นชื่อ account เราใน docker hub _// ต้องสร้าง repo ชื่อเดียวกับเซอร์วิสเราใน docker hub ก่อนนะ_
+
+![](https://scontent.fbkk2-3.fna.fbcdn.net/v/t35.0-12/17692570_10207412039933385_465477278_o.png?oh=a0e00d087b66738756a4750b42d55d51&oe=58E05173)
+
+9. กด `alt + Enter` ตรง docker-maven-plugin เพื่อ import แล้ว sync 
+
+**ต่อไปจะเป็นการ build โปรเจคผ่าน docker ด้วยคำสั่ง ซึ่งจะเป็นการโยน Images ขึ้นใน Docker hub ด้วย**
+10. ปิดที่รันเซิร์ฟทิ้งไว้ทิ้งไปก่อน
+11. 
+``` 
+mvn package docker:build -DpushImage ```
+11. 
