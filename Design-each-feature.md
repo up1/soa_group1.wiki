@@ -1,5 +1,6 @@
-1. User service
-1. Wishlist service
-1. Product service
-1. Billing service
-1. Cart service
+1. [Authentication service](https://github.com/up1/soa_group1/wiki/Authentication-service)
+2. [User service](https://github.com/up1/soa_group1/wiki/User-service)
+3. Wishlist service
+4. Product service
+5. Billing service
+6. Cart service
