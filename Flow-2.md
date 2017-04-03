@@ -1,1 +1,1 @@
-![](https://github.com/up1/soa_group1/blob/master/presentation/flow/flow_2.png?raw=true)
+![](https://scontent.fbkk1-3.fna.fbcdn.net/v/t34.0-12/17760545_1654584297886774_1005995048_n.png?_nc_eui2=v1%3AAeEXGzuBPo4mcRonM_sxvZWDA7EZ0Hij4ArYKEtiCRUg-GGWjBEXuErWCK4w73kzhAHiCduVkxUIcjWIZKIYZ5WR-DIkWOPYal_Jh6CaPfK8Wg&oh=86f47c3b6bb556843b9cbeca1b3f0ddf&oe=58E49C93)
