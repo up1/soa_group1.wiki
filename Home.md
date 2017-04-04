@@ -38,3 +38,4 @@ Welcome to the soa_group1 wiki!
 
 ## Assignment7 01/04/2017
 * [Design each feature](https://github.com/up1/soa_group1/wiki/Design-each-feature)
+* [Personal Task](https://github.com/up1/soa_group1/wiki/Personal-Task)
