@@ -3,4 +3,4 @@
 3. [Wishlist service](https://github.com/up1/soa_group1/wiki/Wishlist-service)
 4. [Product service](https://github.com/up1/soa_group1/wiki/Product-service)
 5. [Billing service](https://github.com/up1/soa_group1/wiki/Billing-service)
-6. Cart service
+6. [Cart service](https://github.com/up1/soa_group1/wiki/Cart-service)
