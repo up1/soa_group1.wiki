@@ -7,6 +7,9 @@
 **Authen-service**
 * Port - 9002
 
+**Cart-service**
+* Port - 9003
+
 **Product-service**
 * Port - 9004
 
@@ -15,9 +18,6 @@
 
 **Billing-service**
 * Port - 9006
-
-**Cart-service**
-* Port - 9007
 
 ### Feature
 * register
