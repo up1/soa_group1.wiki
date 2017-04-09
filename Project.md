@@ -1,5 +1,24 @@
 # ระบบขายสินค้าออนไลน์
 
+### Port and URL
+**User-service**
+* Port - 9001
+
+**Authen-service**
+* Port - 9002
+
+**Product-service**
+* Port - 9004
+
+**Wishlist-service**
+* Port - 9005
+
+**Billing-service**
+* Port - 9006
+
+**Cart-service**
+* Port - 9007
+
 ### Feature
 * register
 * login
