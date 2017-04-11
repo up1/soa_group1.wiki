@@ -1,7 +1,7 @@
 # Welcome to the soa_group1 wiki!
 
 Project Overview
-* [click](link)
+* [click](https://github.com/up1/soa_group1/wiki/Project)
 
 Collaborator
 
