@@ -18,6 +18,7 @@
     ![2](http://i.imgur.com/nZ7mwfg.png)
 1. name : ใส่ data source name  
    type : เลือก Prometheus  
-    ![3](http://i.imgur.com/In1sYwD.png)
+    ![3](http://i.imgur.com/In1sYwD.png)  
+   กด save&test
 
    
