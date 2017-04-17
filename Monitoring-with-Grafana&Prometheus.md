@@ -16,5 +16,8 @@
 1. login ด้วย username: admin , password: admin
 1. กด add data source  
     ![2](http://i.imgur.com/nZ7mwfg.png)
+1. name : ใส่ data source name  
+   type : เลือก Prometheus  
+    ![3](http://i.imgur.com/In1sYwD.png)
 
    
