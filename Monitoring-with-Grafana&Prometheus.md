@@ -7,7 +7,16 @@
    <version>1.0.1</version>
    </dependency>
    ```  
-1. เปิดไฟล์ prometheus.yml ในโฟลเดอร์ที่แตกไว้ ขึ้นมา เพื่อทำการแก้ไข  
+1. เปิดไฟล์ prometheus.yml ในโฟลเดอร์ที่แตกไว้ ขึ้นมา เพื่อทำการแก้ไข
+   ``` 
+   scrape_configs:  
+      - job_name: 'product-service'  
+       scrape_interval: 5s  
+       metrics_path: '/prometheus'  
+       static_configs:  
+        - targets: ['localhost:9004']   
+   ``` 
+   โดยดูการเว้น space ดังรูปข้างล่างนี้  
     ![img](http://i.imgur.com/BVb1ZaU.png)  
 1. โหลด Grafana จาก [`http://docs.grafana.org/installation/windows/`](http://docs.grafana.org/installation/windows/) แล้วทำการแตกไฟล์
 1. เปิดโฟลเดอร์ bin ของ grafana แล้วรัน `grafana-server.exe` ขึ้นมา
