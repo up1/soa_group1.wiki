@@ -4,6 +4,7 @@
 |Authentication Service|/login | POST | Amita |
 |User Service|/user| POST | Amita |
 |            |/user/id| GET | Amita |
+|            |/user/id| PUT| Amita |
 |Product Service | /recentproducts | GET | Pawarisa |
 |                | /products | GET | Pawarisa |
 |                | /products/id | GET | Pawarisa |
