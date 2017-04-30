@@ -2,7 +2,7 @@
 
 ### Port and URL
 **User-service**
-* Port - 9001
+* Port - 9007
 
 **Authen-service**
 * Port - 9002
