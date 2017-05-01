@@ -15,6 +15,7 @@
 
 **Product-service**
 * Port - 9004
+* 128.199.126.179:9004
 
 **Wishlist-service**
 * Port - 9005
