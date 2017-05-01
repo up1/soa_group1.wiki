@@ -7,6 +7,7 @@
 
 **Authen-service**
 * Port - 9002
+* 188.166.182.85:9002/
 
 **Cart-service**
 * Port - 9003
