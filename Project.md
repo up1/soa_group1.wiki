@@ -9,6 +9,7 @@
 
 **Cart-service**
 * Port - 9003
+* 128.199.155.128:9003/
 
 **Product-service**
 * Port - 9004
