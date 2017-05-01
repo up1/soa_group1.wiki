@@ -3,6 +3,7 @@
 ### Port and URL
 **User-service**
 * Port - 9007
+* 128.199.64.78:9007
 
 **Authen-service**
 * Port - 9002
