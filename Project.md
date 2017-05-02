@@ -19,9 +19,11 @@
 
 **Wishlist-service**
 * Port - 9005
+* 188.166.233.180:9005
 
 **Billing-service**
 * Port - 9006
+* 128.199.153.227:9006
 
 ### Feature
 * register
